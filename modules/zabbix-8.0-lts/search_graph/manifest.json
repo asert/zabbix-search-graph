@@ -1,0 +1,17 @@
+{
+	"manifest_version": 2.0,
+	"id": "search_graph",
+	"type": "module",
+	"name": "Search Graphs",
+	"version": "1.0.0",
+	"namespace": "SearchGraph",
+	"author": "asert",
+	"description": "Adds graph search results to Zabbix 8.0 LTS global search.",
+	"url": "https://github.com/asert/zabbix-search-graph",
+	"actions": {
+		"search": {
+			"class": "Search",
+			"view": "search"
+		}
+	}
+}
